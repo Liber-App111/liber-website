@@ -1,13 +1,10 @@
 # Liber
 
-> Liber is a simple journal for homeschooling parents. Families write a line or two about something that happened, add a photo if they like, and over weeks and months those moments build into a record of each child's learning, in the parent's words.
+> Liber is a learning journal for homeschooling families. Parents write a line or two about something that happened, add photos if they like, and choose which child it's about. Liber keeps every entry dated and organised by child and learning area, and exports them as a PDF portfolio when someone asks to see the learning.
 
-Liber is a learning-journal web app for homeschooling families, made in Australia. It is built especially for relaxed, interest-led and unschooling families. Parents write down ordinary moments; Liber keeps each one, dated, for each child. With Liber Plus, a parent can prepare and export a Learning Record from what they have already kept.
+Liber is a learning-journal web app for homeschooling families, made in Australia. It is built especially for relaxed, interest-led and unschooling families. Parents record what actually happened, not what was planned; Liber keeps each entry, dated, for each child. With Liber Plus, a parent can export a portfolio of what they have already kept.
 
-Liber is deliberately not a curriculum tool. It does not grade, score, assess or diagnose children, does not plan lessons, and never shows what is "missing". Parents' own words stay at the centre, and every moment is one a parent wrote.
-
-## Recognition (being introduced gradually)
-Liber is being designed to point out things that keep appearing across a family's moments, always showing the parent the moments it means so they can check them. By design nothing is pointed out until it appears in at least three moments on at least three different days. It is included on both plans and is being introduced gradually, so it is not yet available to most families.
+Liber does not grade, score, rank or diagnose children. Parents' own words stay at the centre: every entry is one a parent wrote, and exports show it as written.
 
 ## Who it's for
 - Relaxed, interest-led and unschooling homeschool families
@@ -15,9 +12,11 @@ Liber is being designed to point out things that keep appearing across a family'
 - Homeschool families across Australia and New Zealand
 
 ## Key features
-- Write a moment in a line or two, with an optional photo
-- Record for each child; each child's Record gathers their moments over time
-- Optional organisation by a learning path or the family's own categories
+- Write an entry in a line or two, with optional photos; change the date to add earlier days
+- Choose which child (or children) each entry is about
+- Optional learning areas and curriculum outcomes on each entry
+- Look back over weeks, terms and years for each child
+- Portfolio export (Liber Plus): a PDF grouped by child, in a simple or detailed layout
 
 ## Pricing
 - Free ($0): unlimited journal entries, photos, all your children, learning areas and curriculum outcomes, recent entries and recent progress. Older entries are hidden on the free plan but never deleted.
@@ -25,7 +24,7 @@ Liber is being designed to point out things that keep appearing across a family'
 
 ## Pages
 - https://liber.net.au/ : what Liber is and how it works
-- https://liber.net.au/learning-record/ : what a Learning Record is, and how it differs from a portfolio
+- https://liber.net.au/learning-record/ : portfolio export: what's in a Liber portfolio and how to create one
 - https://liber.net.au/am-i-doing-enough/ : a kinder way to answer the most common homeschool question
 - https://liber.net.au/about/ : who makes Liber
 - https://liber.net.au/guides/ : practical guides for homeschool records
