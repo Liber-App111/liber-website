@@ -165,5 +165,5 @@ The homepage quotes Cherie verbatim: "…a place for me to record what Lenny is 
 ## R2. Before merge: which product does the site describe?
 New signups land in the V1 app (V2 is enabled only for family 30). V1 shows and charges Liber Plus at $12 AUD a month (legacy Stripe price; V1 checkout sends no billing_interval). The current live site describes V2: $9/$90, 20 moments a month, voice capture, family sharing, Record, Recognition, Learning Records. This branch describes V1 as it is today. If V2 becomes the signup destination instead, swap the pricing back to $9/$90 and restore the V2 features.
 
-## R3. Learning Record page
-`/learning-record/` still describes the V2 Learning Record. It is removed from the homepage navigation and footer on this branch, but the page itself is unchanged and still public. Rewrite it or redirect it before merge.
+## R3. Learning Record page: DONE on this branch (28 Nov)
+`/learning-record/` is rewritten as an accurate portfolio-export page in the new design (URL kept for SEO). Navigation is renamed to "Portfolios" on every page and `llms.txt` is corrected. The old example Learning Record strip (V2 output; Lisa consented) is no longer used on this branch; the images remain in `images/`. The unlinked `for-separated-families` page still describes family sharing (item 6 above).
