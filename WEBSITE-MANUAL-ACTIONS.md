@@ -191,7 +191,7 @@ To use them:
 
 ## Revision 3 (28 Nov 2026)
 - Testimonials removed from the homepage. The "homeschooling mum" quote and the Zephyr quote had no recorded consent; Zephyr is on the LIVE site today. To restore either, record written consent here.
-- Photography: 14 photos from family 30 (the founder's household), chosen by Claude at Adam's instruction on 28 Nov. Preference given to photos with no identifiable face (hands, animals, objects, backs, distant figures). Photos with recognisable faces: lr-canoe (side profiles), lr-horse, lr-archery, lr-paddock (distant). All metadata (EXIF/GPS/comments) stripped; re-encoded WebP at 800 px. Fictional names (Noah, Lachlan, Matilda) are used beside real photos, with a note on the page that names are invented and photos are the founder's own family.
+- Photography: 12 photo files from family 30 (plus archery, baked into the second export sample page) (the founder's household), chosen by Claude at Adam's instruction on 28 Nov. Preference given to photos with no identifiable face (hands, animals, objects, backs, distant figures). Photos with recognisable faces: lr-canoe (side profiles), lr-horse, lr-archery, lr-paddock (distant). All metadata (EXIF/GPS/comments) stripped; re-encoded WebP at 800 px. Fictional names (Noah, Lachlan, Matilda) are used beside real photos, with a note on the page that names are invented and photos are the founder's own family.
   - Lisa's agreement: these come from Lisa's account. Adam to confirm Lisa is happy before deployment.
 
 ## R6. "Coming to Liber" section (hidden)
