@@ -20,9 +20,8 @@ Liber is being designed to point out things that keep appearing across a family'
 - Optional organisation by a learning path or the family's own categories
 
 ## Pricing
-- Free ($0): 20 moments each month, unlimited historical journal, unlimited learners, photos, journal, Record, Recognition (as it is introduced), categories, learning path, raw data export
-- Liber Plus: $9.00 AUD a month or $90.00 AUD a year (saves $18). Adds unlimited moments, voice capture, family sharing, and preparing and exporting Learning Records
-- Everything a family has already written stays theirs on either plan. Plus adds new things and never takes anything away
+- Free ($0): unlimited journal entries, photos, all your children, learning areas and curriculum outcomes, recent entries and recent progress. Older entries are hidden on the free plan but never deleted.
+- Liber Plus: $12.00 AUD a month. Adds full journal history, progress across weeks, terms and years, detailed breakdowns, and portfolio exports (PDF). Cancel in the app at any time.
 
 ## Pages
 - https://liber.net.au/ : what Liber is and how it works

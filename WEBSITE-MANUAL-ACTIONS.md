@@ -154,3 +154,16 @@ Decide with your adviser whether to update the Terms.
 
 **WHEN IT SHOULD BE DONE**
 Soon after launch.
+
+---
+
+# Redesign 2026-11 (branch `website/redesign-2026-11`, local only, NOT pushed)
+
+## R1. Before merge: Cherie's consent
+The homepage quotes Cherie verbatim: "…a place for me to record what Lenny is learning (not what I was teaching!)" and "Liber gives all of these experiences a place to land." No recorded permission was found. Her consent must also cover naming her son, Lenny. The quote carries a dashed DEV-ONLY marker (`.needs-consent`). Remove the class once she has agreed; or replace the quote.
+
+## R2. Before merge: which product does the site describe?
+New signups land in the V1 app (V2 is enabled only for family 30). V1 shows and charges Liber Plus at $12 AUD a month (legacy Stripe price; V1 checkout sends no billing_interval). The current live site describes V2: $9/$90, 20 moments a month, voice capture, family sharing, Record, Recognition, Learning Records. This branch describes V1 as it is today. If V2 becomes the signup destination instead, swap the pricing back to $9/$90 and restore the V2 features.
+
+## R3. Learning Record page
+`/learning-record/` still describes the V2 Learning Record. It is removed from the homepage navigation and footer on this branch, but the page itself is unchanged and still public. Rewrite it or redirect it before merge.
