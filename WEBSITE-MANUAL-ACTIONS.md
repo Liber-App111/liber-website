@@ -188,3 +188,17 @@ To use them:
 ## R5. Insights / Records / V2 calendar: not featured
 - The V2 calendar and Records exist only for V2 (family 30), not for new signups.
 - No V1 Insight screenshot was added, because no real screenshot with presentable data was available. Add one once a presentable account exists.
+
+## Revision 3 (28 Nov 2026)
+- Testimonials removed from the homepage. The "homeschooling mum" quote and the Zephyr quote had no recorded consent; Zephyr is on the LIVE site today. To restore either, record written consent here.
+- Photography: 14 photos from family 30 (the founder's household), chosen by Claude at Adam's instruction on 28 Nov. Preference given to photos with no identifiable face (hands, animals, objects, backs, distant figures). Photos with recognisable faces: lr-canoe (side profiles), lr-horse, lr-archery, lr-paddock (distant). All metadata (EXIF/GPS/comments) stripped; re-encoded WebP at 800 px. Fictional names (Noah, Lachlan, Matilda) are used beside real photos, with a note on the page that names are invented and photos are the founder's own family.
+  - Lisa's agreement: these come from Lisa's account. Adam to confirm Lisa is happy before deployment.
+
+## R6. "Coming to Liber" section (hidden)
+Family sharing, own categories and the month calendar exist only in V2 (3 accounts: 291, 19, 580). New signups get V1, which has a fixed list of 9 learning areas, one parent per account and no calendar. The section is in the page but `hidden`; view it locally at /?preview=coming. Decide whether to show it, given V2 is paused. Do not show it if there is no committed plan to release these.
+
+## R7. /for-separated-families/ (LIVE, noindex)
+The live page says both parents can add moments and invite each other. That is false for new signups. Revision 3 corrects the copy on this branch. Consider fixing live sooner.
+
+## R8. Insights / Record not shown
+On the live app (account 291, free, 31 entries): Insight > Patterns shows the "story is unfolding" empty state; Visibility and Record render blank. Not demonstrable, so not featured. The Plus card "Progress over time" repeats the in-app Plus promise but could not be verified; remove it if it doesn't work for Plus.

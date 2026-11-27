@@ -1,3 +1,6 @@
+/* Local review only: ?preview=coming reveals sections marked hidden + data-preview="coming". */
+(function () { try { var p = new URLSearchParams(location.search).get('preview'); if (!p) return;
+  document.querySelectorAll('[data-preview="' + p + '"]').forEach(function (el) { el.hidden = false; }); } catch (e) {} })();
 /* Liber — shared site behaviour (header shadow + mobile menu).
    Loaded with `defer` on every page. Vanilla JS, no dependencies. */
 (function () {

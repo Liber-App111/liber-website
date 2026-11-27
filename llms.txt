@@ -19,8 +19,8 @@ Liber does not grade, score, rank or diagnose children. Parents' own words stay 
 - Portfolio export (Liber Plus): a PDF grouped by child, in a simple or detailed layout
 
 ## Pricing
-- Free ($0): unlimited journal entries, photos, all your children, learning areas and curriculum outcomes, recent entries and recent progress. Older entries are hidden on the free plan but never deleted.
-- Liber Plus: $9.00 AUD a month. Adds full journal history, progress across weeks, terms and years, detailed breakdowns, and portfolio exports (PDF). Cancel in the app at any time.
+- Free ($0): unlimited journal entries, photos, all your children, learning areas (nine fixed areas, including Other / Elective) and curriculum outcomes, journal search by word, child, subject and date, recent entries and recent progress. Older entries are hidden on the free plan but never deleted.
+- Liber Plus: $9.00 AUD a month. Adds portfolio exports (PDF), full journal history, printing of filtered journal search results, and progress across weeks, terms and years. Cancel in the app at any time.
 
 ## Pages
 - https://liber.net.au/ : what Liber is and how it works
