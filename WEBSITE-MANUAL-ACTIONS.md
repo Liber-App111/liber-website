@@ -170,3 +170,21 @@ New signups land in the V1 app (V2 is enabled only for family 30). V1 shows and 
 
 ## R2 update (28 Nov 2026): pricing now $9
 Adam approved and Claude applied the checkout fix: subscription_type.price_live_id now points at the $9 AUD/month Stripe price (price_1UFWU0Br406doYrI1Aie7syj), and the V1 Subscription page shows $9 (WeWeb v631). The branch now shows $9 AUD a month. The $90 annual plan is NOT advertised, because V1 checkout has no annual option (only the V2 page does).
+
+## Revision 2 (28 Nov 2026)
+- Typography: Manrope for headings and body. Fraunces italic is kept only for small accents (eyebrows, dates, step labels).
+- The sample family is renamed to Lachlan and Noah everywhere: hero card, product panels and the export sample image.
+- Testimonial anonymised: "…a place for me to record what my son is learning (not what I was teaching!)", A homeschooling mum. R1 still applies: consent must be confirmed before deployment, and the dashed DEV ONLY marker remains.
+- How Liber works: four product panels reproduce the real V1 screens (capture bar, filtered journal, subject filter, real export template) with the fictional family.
+- New "Find anything" section, covering Journal search (live since v630/v631).
+
+## R4. Photography from Lisa's account: NOT used
+Lisa's recorded consent (21 Sep) covers only the example Learning Record strip. There is no consent for other photos from her account, and they show identifiable children, so none were taken or used.
+To use them:
+- Lisa (and Adam as parent) approve a specific shortlist in writing;
+- faces are cropped, or photos are chosen without identifiable children;
+- the consent is recorded here.
+
+## R5. Insights / Records / V2 calendar: not featured
+- The V2 calendar and Records exist only for V2 (family 30), not for new signups.
+- No V1 Insight screenshot was added, because no real screenshot with presentable data was available. Add one once a presentable account exists.
