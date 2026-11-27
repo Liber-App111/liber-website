@@ -167,3 +167,6 @@ New signups land in the V1 app (V2 is enabled only for family 30). V1 shows and 
 
 ## R3. Learning Record page: DONE on this branch (28 Nov)
 `/learning-record/` is rewritten as an accurate portfolio-export page in the new design (URL kept for SEO). Navigation is renamed to "Portfolios" on every page and `llms.txt` is corrected. The old example Learning Record strip (V2 output; Lisa consented) is no longer used on this branch; the images remain in `images/`. The unlinked `for-separated-families` page still describes family sharing (item 6 above).
+
+## R2 update (28 Nov 2026): pricing now $9
+Adam approved and Claude applied the checkout fix: subscription_type.price_live_id now points at the $9 AUD/month Stripe price (price_1UFWU0Br406doYrI1Aie7syj), and the V1 Subscription page shows $9 (WeWeb v631). The branch now shows $9 AUD a month. The $90 annual plan is NOT advertised, because V1 checkout has no annual option (only the V2 page does).
