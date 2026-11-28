@@ -1,10 +1,10 @@
 # Liber
 
-> Liber is a learning journal for homeschooling families. Parents write a line or two about something that happened, add photos if they like, and choose which child it's about. Liber keeps every entry dated and organised by child and learning area, and exports them as a PDF portfolio when someone asks to see the learning.
+> Liber is a learning journal for homeschooling families. Parents write a line or two about something that happened, add photos if they like, and choose which child it's about. Liber keeps every moment dated and organised by child and category, and gathers them into a Learning Record when someone asks to see the learning.
 
-Liber is a learning-journal web app for homeschooling families, made in Australia. It is built especially for relaxed, interest-led and unschooling families. Parents record what actually happened, not what was planned; Liber keeps each entry, dated, for each child. With Liber Plus, a parent can export a portfolio of what they have already kept.
+Liber is a learning-journal web app for homeschooling families, made in Australia. It is built especially for relaxed, interest-led and unschooling families. Parents record what actually happened, not what was planned; Liber keeps each moment, dated, for each child. With Liber Plus, a parent can prepare a Learning Record of what they have already kept.
 
-Liber does not grade, score, rank or diagnose children. Parents' own words stay at the centre: every entry is one a parent wrote, and exports show it as written.
+Liber does not grade, score, rank or diagnose children. Parents' own words stay at the centre: every entry is one a parent wrote, and Learning Records show it exactly as written.
 
 ## Who it's for
 - Relaxed, interest-led and unschooling homeschool families
@@ -12,19 +12,21 @@ Liber does not grade, score, rank or diagnose children. Parents' own words stay 
 - Homeschool families across Australia and New Zealand
 
 ## Key features
-- Write an entry in a line or two, with optional photos; change the date to add earlier days
-- Choose which child (or children) each entry is about
-- Optional learning areas and curriculum outcomes on each entry
-- Look back over weeks, terms and years for each child
-- Portfolio export (Liber Plus): a PDF grouped by child, in a simple or detailed layout
+- Write a moment in a line or two, with optional photos; change the date to add earlier days
+- Choose which child (or children) each moment is about
+- Categories: your own, or the learning areas of your Australian state or territory, or New Zealand (a Learning Path)
+- Journal as a list or a month calendar with each day's photo; search your own words
+- Learning Records (Liber Plus): one child, any period, your own words with dates, categories and photos, saved as a file
+- Family sharing (Liber Plus): invite someone to read the journal and Learning Records
+- Download all your data on any plan
 
 ## Pricing
-- Free ($0): unlimited journal entries, photos, all your children, learning areas (nine fixed areas, including Other / Elective) and curriculum outcomes, journal search by word, child, subject and date, and your 30 most recent entries. Older entries are hidden on the free plan but never deleted.
-- Liber Plus: $9.00 AUD a month. Adds portfolio exports (PDF), full journal history and printing of filtered journal search results. Cancel in the app at any time.
+- Free ($0): 20 new moments each calendar month, photos, all your children, your own categories or your state's/territory's (or New Zealand's) learning areas, journal, calendar and search, and a free download of all your data. Nothing already kept is ever hidden or locked.
+- Liber Plus: $9 AUD a month or $90 AUD a year. Adds unlimited moments, Learning Records (prepare one for a child over any period and save it as a file), family sharing (invite someone to read the journal and Learning Records) and voice capture. End your plan in the app at any time.
 
 ## Pages
 - https://liber.net.au/ : what Liber is and how it works
-- https://liber.net.au/learning-record/ : portfolio export: what's in a Liber portfolio and how to create one
+- https://liber.net.au/learning-record/ : Learning Records: what's in one and how to make one
 - https://liber.net.au/am-i-doing-enough/ : a kinder way to answer the most common homeschool question
 - https://liber.net.au/about/ : who makes Liber
 - https://liber.net.au/guides/ : practical guides for homeschool records

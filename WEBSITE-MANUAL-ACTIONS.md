@@ -212,3 +212,15 @@ On the live app (account 291, free, 31 entries): Insight > Patterns shows the "s
 - "Progress across weeks, terms and years" and "recent progress" are removed everywhere (UNVERIFIED: V1 Record and Insight render blank or empty on account 291). Restore once verified on a Plus account.
 - Free plan is described as "your 30 most recent entries" (V1 API 65 locks entries beyond the 30 most recent on free).
 - Pricing: V1 signup = $9 AUD monthly only, verified 28 Nov. V2 has a 20-moments-a-month free cap and a $90/yr option, but neither applies to new signups, so neither is shown.
+
+## Final release decisions (28 Nov 2026, confirmed by Adam)
+- Testimonials: permission confirmed for Cherie and Zephyr. Both reinstated ("Cherie, homeschooling mum"; "Zephyr, homeschooling mum"). R1 closed.
+- Photos: all approved for publication. R4 closed.
+- The site describes Liber V2, which every new sign-up receives. Verified: API 213 /rollout sends any account created after 2026-09-20T11:12Z with no v2_rollout row to V2. Real post-cutover accounts (users 919–944) have V2 families and 37 V2 moments, and zero V1 journals. Existing pre-cutover accounts stay on V1 unless enrolled.
+- V2 facts used on the site:
+  - Free: 20 new moments a month (fn 73).
+  - Plus: unlimited moments, Learning Records (prepare and save as a file; the paid PDF render flag LEARNING_RECORD_PDF_ENABLED is OFF, so "PDF" is never claimed), family sharing (read access), voice capture.
+  - Pricing: $9/month or $90/year (subscription_type row 3).
+  - Learning Path: every Australian state and territory, NZ, or My own categories.
+  - Free data download.
+- R6, R7 and R8 above are superseded.
