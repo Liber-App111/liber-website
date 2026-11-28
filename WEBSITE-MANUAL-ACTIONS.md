@@ -202,3 +202,13 @@ The live page says both parents can add moments and invite each other. That is f
 
 ## R8. Insights / Record not shown
 On the live app (account 291, free, 31 entries): Insight > Patterns shows the "story is unfolding" empty state; Visibility and Record render blank. Not demonstrable, so not featured. The Plus card "Progress over time" repeats the in-app Plus promise but could not be verified; remove it if it doesn't work for Plus.
+
+## Feature accuracy audit (28 Nov 2026) — supersedes R6 and R8 above
+- V2 features are shown as implemented, never "coming soon", in a visible "In the new Liber app" section, labelled "New app" and "not yet open to new sign-ups":
+  - own categories (APIs 168/169/174/190; in production use by family 30: Mindfulness, coding, Mental health awareness, Social Skills);
+  - month calendar (published page /v2-journal-calendar);
+  - family sharing (APIs 198/203/204/209, Plus-gated server-side; invitation accepted in production on 24 Sep 2026).
+- Sharing is READ access only. POST /observations (165) writes to the caller's own family, and PUT journals (173) is owner-only. The Family screen offers "They can also add moments", but that is not backed by the API (PARTIALLY IMPLEMENTED), so the site never claims shared capture.
+- "Progress across weeks, terms and years" and "recent progress" are removed everywhere (UNVERIFIED: V1 Record and Insight render blank or empty on account 291). Restore once verified on a Plus account.
+- Free plan is described as "your 30 most recent entries" (V1 API 65 locks entries beyond the 30 most recent on free).
+- Pricing: V1 signup = $9 AUD monthly only, verified 28 Nov. V2 has a 20-moments-a-month free cap and a $90/yr option, but neither applies to new signups, so neither is shown.
